@@ -1,9 +1,9 @@
 CSC584 Individual Assignment 2 – Profile Management System
-Student Name	YOUR NAME HERE
-Student ID	YOUR STUDENT ID HERE
+Student Name	RAJA ADIB MUHAIMIN BIN RAJA ZAMERI
+Student ID	2026117503
 Course	CSC584
 Project Description
-An upgrade of the Assignment 1 Profile Application into a Profile Management System. Student profiles are now stored in a Java DB (Derby) database through JDBC instead of being shown once and forgotten. Users can add, view, search, filter, edit and delete profiles.
+An upgrade of the Assignment 1 Profile Application into a Profile Management System. Student profiles are now stored in a database instead of being shown once and forgotten. Users can add, view, search, filter, edit and delete profiles.
 
 The project follows the MVC pattern:
 
@@ -79,4 +79,4 @@ All profiles – cards	Cards
 Search and filter	Search
 Edit profile	Edit
 Delete confirmation	Delete
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bdfbd50e-d0e9-49f5-bae6-da9beb14c1cc" />
+
