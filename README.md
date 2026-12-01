@@ -1,5 +1,5 @@
 CSC584 Individual Assignment 2 – Profile Management System
-Student Name	RAJA ADIB MUHAIMIN BIN RAJA ZAMERI
+\nStudent Name	RAJA ADIB MUHAIMIN BIN RAJA ZAMERI
 Student ID	2026117503
 Course	CSC584
 Project Description
