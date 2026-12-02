@@ -50,7 +50,6 @@ The project follows the **MVC** pattern:
 ```
 CSC584-Individual-Assignment-2
 ├── database.sql
-├── README.md
 ├── src/java/com/profile
 │   ├── ProfileBean.java
 │   ├── DBConnection.java
@@ -65,8 +64,8 @@ CSC584-Individual-Assignment-2
 │   ├── css/style.css
 │   ├── js/app.js
 │   └── WEB-INF
-│       ├── includes/        (shared header, footer and form)
-│       └── lib/             (optional: extra JDBC driver jars)
+│       ├── includes/       
+│       └── lib/            
 └── screenshots
 ```
 
