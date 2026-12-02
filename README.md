@@ -93,11 +93,10 @@ CSC584-Individual-Assignment-2
 
 | Page | Screenshot |
 |---|---|
-| Add profile form | <img width="1897" height="867" alt="image" src="https://github.com/user-attachments/assets/e57af15c-f6a3-4eb9-a0ef-ae90c1bcc26b" />
- |
-| Saved profile (`profile.jsp`) | ![Profile](screenshots/profile.png) |
-| All profiles – table | ![Table](screenshots/view-profiles-table.png) |
-| All profiles – cards | ![Cards](screenshots/view-profiles-cards.png) |
-| Search and filter | ![Search](screenshots/search-filter.png) |
-| Edit profile | ![Edit](screenshots/edit-profile.png) |
-| Delete confirmation | ![Delete](screenshots/delete-confirm.png) |
+| Add profile form | <img width="1897" height="867" alt="image" src="https://github.com/user-attachments/assets/e57af15c-f6a3-4eb9-a0ef-ae90c1bcc26b" /> |
+| Saved profile | <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2d618ea-660d-4586-aa15-7f99d186a331" /> |
+| All profiles – table | <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0df5c318-06ab-4c23-96f1-a82c92c4ec42" /> |
+| All profiles – cards | <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bbcd8ec7-a364-4982-97a7-a56606c0ae69" /> |
+| Search and filter | <img width="1321" height="262" alt="image" src="https://github.com/user-attachments/assets/581f15f8-e954-4ad9-95a2-a8d8deda8e56" /> |
+| Edit profile | <img width="1900" height="865" alt="image" src="https://github.com/user-attachments/assets/e356520c-40d5-44b8-998d-2bf1f3bb7167" /> |
+| Delete confirmation | <img width="1427" height="256" alt="image" src="https://github.com/user-attachments/assets/880da628-ce59-440f-a30b-4ecab7751985" /> |
