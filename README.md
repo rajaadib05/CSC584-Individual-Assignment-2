@@ -93,7 +93,8 @@ CSC584-Individual-Assignment-2
 
 | Page | Screenshot |
 |---|---|
-| Add profile form | ![Add profile](screenshots/add-profile.png) |
+| Add profile form | <img width="1897" height="867" alt="image" src="https://github.com/user-attachments/assets/e57af15c-f6a3-4eb9-a0ef-ae90c1bcc26b" />
+ |
 | Saved profile (`profile.jsp`) | ![Profile](screenshots/profile.png) |
 | All profiles – table | ![Table](screenshots/view-profiles-table.png) |
 | All profiles – cards | ![Cards](screenshots/view-profiles-cards.png) |
