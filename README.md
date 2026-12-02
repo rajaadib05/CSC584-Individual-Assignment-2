@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Student Name** | _YOUR NAME HERE_ |
-| **Student ID** | _YOUR STUDENT ID HERE_ |
+| **Student Name** | RAJA ADIB MUHAIMIN BIN RAJA ZAMERI|
+| **Student ID** | 2026117503 |
 | **Course** | CSC584 |
 
 ## Project Description
