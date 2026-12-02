@@ -1,0 +1,57 @@
+<%-- Expects: editMode (true/false) and optional request attributes "profile" and "errors" --%>
+<c:if test="${not empty errors}">
+    <div class="alert alert-error" role="alert">
+        Please fix the following:
+        <ul><c:forEach var="e" items="${errors}"><li><c:out value="${e}" /></li></c:forEach></ul>
+    </div>
+</c:if>
+
+<form action="${ctx}/ProfileServlet" method="post">
+    <input type="hidden" name="action" value="${editMode ? 'update' : 'add'}">
+
+    <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" maxlength="100" placeholder="e.g. Ali bin Abu"
+               value="<c:out value='${profile.name}'/>" required>
+    </div>
+
+    <div class="form-group">
+        <label for="studentID">Student ID</label>
+        <input type="text" id="studentID" name="studentID" maxlength="20" placeholder="e.g. 2024123456"
+               pattern="[A-Za-z0-9]+" title="Letters and numbers only"
+               value="<c:out value='${profile.studentID}'/>" ${editMode ? 'readonly' : ''} required>
+        <c:if test="${editMode}"><div class="hint">The Student ID identifies the record and cannot be changed.</div></c:if>
+    </div>
+
+    <div class="form-group">
+        <label for="programme">Programme</label>
+        <input type="text" id="programme" name="programme" maxlength="100"
+               placeholder="e.g. CS230 - Bachelor of Computer Science"
+               value="<c:out value='${profile.programme}'/>" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" maxlength="100" placeholder="e.g. name@student.uitm.edu.my"
+               value="<c:out value='${profile.email}'/>" required>
+    </div>
+
+    <div class="form-group">
+        <label for="hobbies">Hobbies</label>
+        <input type="text" id="hobbies" name="hobbies" maxlength="255" placeholder="e.g. Coding, Gaming, Football"
+               value="<c:out value='${profile.hobbies}'/>" required>
+        <div class="hint">Separate hobbies with commas.</div>
+    </div>
+
+    <div class="form-group">
+        <label for="introduction">Short Self-Introduction</label>
+        <textarea id="introduction" name="introduction" rows="4" maxlength="500"
+                  placeholder="Tell us a little bit about yourself..." required><c:out value="${profile.introduction}"/></textarea>
+        <div class="hint" id="introCount">0 / 500</div>
+    </div>
+
+    <button type="submit" class="btn btn-block">${editMode ? 'Save changes' : 'Save profile'}</button>
+    <c:if test="${editMode}">
+        <a href="${ctx}/ProfileServlet?action=view&amp;id=<c:out value='${profile.studentID}'/>" class="btn btn-grey btn-block" style="margin-top:10px">Cancel</a>
+    </c:if>
+</form>

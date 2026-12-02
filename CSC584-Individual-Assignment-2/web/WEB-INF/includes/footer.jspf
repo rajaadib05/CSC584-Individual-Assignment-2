@@ -1,0 +1,5 @@
+</main>
+<footer>CSC584 Individual Assignment 2 &middot; Profile Management System</footer>
+<script src="${ctx}/js/app.js"></script>
+</body>
+</html>

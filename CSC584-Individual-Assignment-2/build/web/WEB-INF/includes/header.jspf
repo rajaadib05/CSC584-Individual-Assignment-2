@@ -1,0 +1,29 @@
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions" %>
+<c:set var="ctx" value="${pageContext.request.contextPath}" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><c:out value="${pageTitle}" /> | Profile Management System</title>
+    <link rel="stylesheet" href="${ctx}/css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="topbar-inner">
+        <a class="brand" href="${ctx}/ProfileServlet">Student <span>Profiles</span></a>
+        <nav class="nav">
+            <a href="${ctx}/ProfileServlet" class="${activeNav == 'list' ? 'active' : ''}">All Profiles</a>
+            <a href="${ctx}/index.jsp" class="${activeNav == 'add' ? 'active' : ''}">Add Profile</a>
+        </nav>
+    </div>
+</header>
+<main class="page ${pageWidth}">
+<%-- One-time status message, sent as ?msg=... after a redirect --%>
+<c:choose>
+    <c:when test="${param.msg == 'added'}"><div class="alert alert-ok" role="status">Profile saved successfully.</div></c:when>
+    <c:when test="${param.msg == 'updated'}"><div class="alert alert-ok" role="status">Profile updated successfully.</div></c:when>
+    <c:when test="${param.msg == 'deleted'}"><div class="alert alert-ok" role="status">Profile deleted.</div></c:when>
+    <c:when test="${param.msg == 'notfound'}"><div class="alert alert-error" role="alert">That profile could not be found. It may have been deleted already.</div></c:when>
+</c:choose>
