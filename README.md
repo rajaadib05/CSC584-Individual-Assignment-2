@@ -20,7 +20,7 @@ The project follows the **MVC** pattern:
 | View | JSP pages | `index.jsp`, `profile.jsp`, `viewProfiles.jsp`, `editProfile.jsp`, `error.jsp` |
 | Controller | Servlet | `ProfileServlet.java` |
 
-**Technologies:** HTML forms, Java Servlet, JavaBean, JDBC, JSP + JSTL, Java DB (Derby), CSS, a little JavaScript.
+**Technologies:** HTML forms, Java Servlet, JavaBean, JDBC, JSP + JSTL, Java DB (Derby), CSS, JavaScript.
 
 ## Implemented Features
 
